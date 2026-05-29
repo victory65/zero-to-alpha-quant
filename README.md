@@ -16,7 +16,7 @@ Welcome to my quantitative development portfolio! This repository tracks my jour
 ## 🗺️ Roadmap Progress
 
 ### 🟢 Phase 1: Data & Market Fundamentals (Projects 1–15)
-- [ ] **Project 01:** Multi-Asset OHLCV Data Pipeline
+- [x] **Project 01:** Multi-Asset OHLCV Data Pipeline
 - [ ] **Project 02:** Market Returns Dashboard
 - [ ] **Project 03:** Correlation Matrix Explorer
 - [ ] **Project 04:** Volatility Surface Builder
